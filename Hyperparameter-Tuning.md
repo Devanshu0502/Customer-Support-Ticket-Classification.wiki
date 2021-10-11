@@ -1,0 +1,5 @@
+A hyper meter is a parameter whose value is used to control the learning process. In machine learning. Hyperparameter optimization or tuning is the problem of choosing a set of optimal hyperparameters for a learning algorithm. Hyperparameter optimization finds a tuple of hypermeters that yields an optimal model which minimizes a predefined loss function on given independent variables. There are two methods to achieve this goal.
+
+**1.GridSearchCV :** It implements the most obvious way of finding an optimal value for anything. It simply tries all the possible values (that you pass) one at a time and returns which one yielded the best model results, based on the scoring that you want.
+
+**2.RandomizedSearchCV :** RandomSearchCV has the same purpose as GridSearchCV: they both were designed to find the best parameters to improve your model. However, here not all parameters are tested. Rather, the search is randomized, and all the other parameters are held constant while the parameters we are testing are variable.
