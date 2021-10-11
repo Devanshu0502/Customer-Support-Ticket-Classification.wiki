@@ -1,0 +1,1 @@
+The solution will focus on developing a classification system that is capable of identifying and assigning the appropriate customer-level support to resolve the customer queries in time. A simple UI interface will be developed where a user query is given as input, and the outcome is the assigned level (L0 or L1) along with a probability score.
