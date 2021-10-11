@@ -1,0 +1,2 @@
+Streamlit is an open-source python library that makes it easy to create and share beautiful, custom web apps for machine learning and data science. In just a few minutes, you can build and deploy powerful data apps.
+In this project, we have created the application user interface using the streamlit module of python. So, there are primarily two functions in this application, one is to preprocess the ticket information input by the user and convert it into the tf-idf vector. And the other is to predict the maturity of the ticket.
